@@ -14,7 +14,7 @@ I'm currently working on a horror visual novel game.
 - ConUHacks X 2025
 - @Hack 2026
 - MPC Hacks 2026
-- ENGCOMM X 2026 (Round 1 & 2)
+- ENGCOMM X 2026 (Rounds 1 & 2)
 
 
 <!--
